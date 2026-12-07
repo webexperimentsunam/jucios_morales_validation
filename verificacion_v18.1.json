@@ -1,0 +1,20 @@
+{
+  "version": "18.1-reclutamiento",
+  "base": "jucios_morales_validation-main (1).zip",
+  "changed": {
+    "index.html": {
+      "sha256": "f7dfe1a164b6b100b3d43a4c1a15b0cfbe21669077d3b40711ce0e7a2015becd",
+      "bytes": 340455
+    },
+    "validacion-config.js": {
+      "sha256": "4ce5c60bb91d7b0100dec76aae0b92389c44783481a05b5fdfe98e1b18e73451",
+      "bytes": 723
+    },
+    "validacion-grupos.js": {
+      "sha256": "4cad5e5f7791323716a1f154cded060156ce35a0f5baa7d9d4225440223a527c",
+      "bytes": 8722
+    }
+  },
+  "storage_and_trials_unchanged": true,
+  "remote_export_tested": false
+}

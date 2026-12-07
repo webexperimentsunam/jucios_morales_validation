@@ -172,10 +172,10 @@
 <script src="./survey.js?v=18.0-original"></script>
 <link href="./evaluacion.css?v=18.0-original" rel="stylesheet"/>
 <script src="./evaluacion.js?v=18.0-original"></script>
-<script src="./validacion-config.js?v=18.0-original"></script>
-<script src="./validacion-grupos.js?v=18.0-original"></script>
+<script src="./validacion-config.js?v=18.1-reclutamiento"></script>
+<script src="./validacion-grupos.js?v=18.1-reclutamiento"></script>
 <script src="./validacion-recibo.js?v=18.0-original"></script>
-<script>window.ValidacionVersion = 'v18-original-intacto-sesiones';</script>
+<script>window.ValidacionVersion = 'v18.1-reclutamiento';</script>
 
 <script id="generated-script">
 
@@ -5380,7 +5380,7 @@ window.ExpBuilderNavigation?.registerTrial(1793649983720, Final$20$Experimento_p
     window.JuiciosSurvey.install(timeline);
     window.JuiciosEvaluacion.install(timeline);
     window.ExpBuilderNavigation?.attach(jsPsych, timeline);
-    // Los metadatos de curso se asocian mediante la API publica de jsPsych.
+    // Los metadatos de curso y reclutamiento se asocian mediante la API publica de jsPsych.
     // No se altera on_data_update, appendEvents, completeSession ni retryExport.
     const _vmAccess = window.ValidacionGrupos.initialize(trialSessionId);
     jsPsych.data.addProperties({
@@ -5388,7 +5388,8 @@ window.ExpBuilderNavigation?.registerTrial(1793649983720, Final$20$Experimento_p
       vm_curso: _vmAccess.curso || '',
       vm_etiqueta_curso: _vmAccess.etiquetaCurso || '',
       vm_codigo_participacion: _vmAccess.codigo || '',
-      vm_prueba: Boolean(_vmAccess.piloto)
+      vm_prueba: Boolean(_vmAccess.piloto),
+      vm_reclutador: _vmAccess.reclutador || ''
     });
     if (VALIDACION_PRUEBA_ACTIVA) {
       jsPsych.data.addProperties({ modo_prueba: '3_ensayos', version_parche_prueba: VALIDACION_PRUEBA_VERSION });
