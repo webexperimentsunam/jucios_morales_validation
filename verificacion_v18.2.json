@@ -1,0 +1,36 @@
+{
+  "version": "18.2-reclutamiento",
+  "base": "Validacion_v18.1_reclutamiento.zip",
+  "changed": {
+    "index.html": {
+      "sha256": "b6d48af8a6be378376f866181965fdc32404ec8a3814ba4887d83a1481ce1342",
+      "bytes": 340455
+    },
+    "validacion-config.js": {
+      "sha256": "466a67c7bd6db5d337c6b9d670a78ee30493c0a27c406b6eb7f89a8abab93714",
+      "bytes": 737
+    },
+    "validacion-grupos.js": {
+      "sha256": "60763ba2820761154c145bcdd2830c7e5afacc0a98ba112b80b4c2ef40f84d44",
+      "bytes": 8463
+    }
+  },
+  "index_only_version_tags_changed": true,
+  "storage_and_trials_unchanged": true,
+  "syntax_checked": true,
+  "local_test_groups_passed": 11,
+  "local_test_groups": [
+    "10 public recruiter codes, data and actual index properties",
+    "all 20 student group/recruiter combinations",
+    "general public and students without recruiter",
+    "combined pilot and receipt",
+    "public pilot",
+    "same session reentry with and without recruiter retains code and folio",
+    "change of recruiter, mode, course or pilot rejected; stored record intact",
+    "legacy public and student sessions not retroactively assigned",
+    "v18.1 public assigned session preserved",
+    "invalid links still rejected",
+    "same researcher across modes and new sessions independent"
+  ],
+  "remote_export_tested": false
+}

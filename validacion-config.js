@@ -6,7 +6,7 @@ window.VALIDACION_CURSOS = Object.freeze({
   'grupo-02': { etiqueta: 'Grupo 02' }
 });
 
-/* Reclutamiento público: asignar cada código a un investigador en una
+/* Reclutamiento público y estudiantil: asignar cada código a un investigador en una
    tabla privada. No incluir nombres ni reutilizar códigos. */
 window.VALIDACION_RECLUTADORES = Object.freeze({
   'inv-01': true,
